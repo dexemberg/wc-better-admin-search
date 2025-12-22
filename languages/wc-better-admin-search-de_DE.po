@@ -1,0 +1,91 @@
+# Copyright (C) 2025 WooCommerce Better Admin Search
+# This file is distributed under the same license as the WooCommerce Better Admin Search package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Better Admin Search 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wc-better-admin-search\n"
+"POT-Creation-Date: 2025-12-04 12:00+0000\n"
+"PO-Revision-Date: 2025-12-05 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: wc-better-admin-search.php:XXX
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: wc-better-admin-search.php:XXX
+msgid "WC Better Admin Search Settings"
+msgstr "WC Better Admin Search Einstellungen"
+
+#: wc-better-admin-search.php:XXX
+msgid "Search"
+msgstr "Suche"
+
+#: wc-better-admin-search.php:XXX
+msgid "Settings saved!"
+msgstr "Einstellungen gespeichert!"
+
+#: wc-better-admin-search.php:XXX
+msgid "WooCommerce Better Admin Search Settings"
+msgstr "WooCommerce Better Admin Search Einstellungen"
+
+#: wc-better-admin-search.php:XXX
+msgid "AJAX searches"
+msgstr "AJAX-Suchen"
+
+#: wc-better-admin-search.php:XXX
+msgid "This setting applies only to AJAX searches, such as on order pages, upsells, cross-sells, and grouped products."
+msgstr "Diese Einstellung gilt nur für AJAX-Suchen, z. B. auf Bestellseiten, Upsells, Cross-Sells und gruppierten Produkten."
+
+#: wc-better-admin-search.php:XXX
+msgid "Search in variations"
+msgstr "In Variationen suchen"
+
+#: wc-better-admin-search.php:XXX
+msgid "Include product variations in search results"
+msgstr "Produktvariationen in Suchergebnisse einbeziehen"
+
+#: wc-better-admin-search.php:XXX
+msgid "AJAX Results Limit"
+msgstr "AJAX-Ergebnislimit"
+
+#: wc-better-admin-search.php:XXX
+msgid "Maximum number of results to return in AJAX searches (default: 30). Set to 0 for no limit."
+msgstr "Maximale Anzahl der Ergebnisse bei AJAX-Suchen (Standard: 30). Auf 0 setzen für kein Limit."
+
+#: wc-better-admin-search.php:XXX
+msgid "Products Page"
+msgstr "Produktseite"
+
+#: wc-better-admin-search.php:XXX
+msgid "This setting works only on the Products page."
+msgstr "Diese Einstellung funktioniert nur auf der Produktseite."
+
+#: wc-better-admin-search.php:XXX
+msgid "Sort order"
+msgstr "Sortierreihenfolge"
+
+#: wc-better-admin-search.php:XXX
+msgid "Newest first (largest ID first)"
+msgstr "Neueste zuerst (größte ID zuerst)"
+
+#: wc-better-admin-search.php:XXX
+msgid "Oldest first (smallest ID first)"
+msgstr "Älteste zuerst (kleinste ID zuerst)"
+
+#: wc-better-admin-search.php:XXX
+msgid "Alphabetical (A-Z)"
+msgstr "Alphabetisch (A-Z)"
+
+#: wc-better-admin-search.php:XXX
+msgid "Products Page Results Limit"
+msgstr "Ergebnislimit der Produktseite"
+
+#: wc-better-admin-search.php:XXX
+msgid "Maximum number of results to show on the Products page (default: -1 for no limit, uses WordPress default). Set to 0 or -1 for no limit."
+msgstr "Maximale Anzahl der Ergebnisse auf der Produktseite (Standard: -1 für kein Limit, verwendet WordPress-Standard). Auf 0 oder -1 setzen für kein Limit."

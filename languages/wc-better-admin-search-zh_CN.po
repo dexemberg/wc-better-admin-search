@@ -1,0 +1,91 @@
+# Copyright (C) 2025 WooCommerce Better Admin Search
+# This file is distributed under the same license as the WooCommerce Better Admin Search package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Better Admin Search 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wc-better-admin-search\n"
+"POT-Creation-Date: 2025-12-04 12:00+0000\n"
+"PO-Revision-Date: 2025-12-05 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: wc-better-admin-search.php:XXX
+msgid "Settings"
+msgstr "设置"
+
+#: wc-better-admin-search.php:XXX
+msgid "WC Better Admin Search Settings"
+msgstr "WC Better Admin Search 设置"
+
+#: wc-better-admin-search.php:XXX
+msgid "Search"
+msgstr "搜索"
+
+#: wc-better-admin-search.php:XXX
+msgid "Settings saved!"
+msgstr "设置已保存！"
+
+#: wc-better-admin-search.php:XXX
+msgid "WooCommerce Better Admin Search Settings"
+msgstr "WooCommerce Better Admin Search 设置"
+
+#: wc-better-admin-search.php:XXX
+msgid "AJAX searches"
+msgstr "AJAX 搜索"
+
+#: wc-better-admin-search.php:XXX
+msgid "This setting applies only to AJAX searches, such as on order pages, upsells, cross-sells, and grouped products."
+msgstr "此设置仅适用于 AJAX 搜索，例如订单页面、追加销售、交叉销售和组合产品。"
+
+#: wc-better-admin-search.php:XXX
+msgid "Search in variations"
+msgstr "在变体中搜索"
+
+#: wc-better-admin-search.php:XXX
+msgid "Include product variations in search results"
+msgstr "在搜索结果中包含产品变体"
+
+#: wc-better-admin-search.php:XXX
+msgid "AJAX Results Limit"
+msgstr "AJAX 结果限制"
+
+#: wc-better-admin-search.php:XXX
+msgid "Maximum number of results to return in AJAX searches (default: 30). Set to 0 for no limit."
+msgstr "AJAX 搜索中返回的最大结果数（默认值：30）。设置为 0 表示无限制。"
+
+#: wc-better-admin-search.php:XXX
+msgid "Products Page"
+msgstr "产品页面"
+
+#: wc-better-admin-search.php:XXX
+msgid "This setting works only on the Products page."
+msgstr "此设置仅在产品页面上有效。"
+
+#: wc-better-admin-search.php:XXX
+msgid "Sort order"
+msgstr "排序顺序"
+
+#: wc-better-admin-search.php:XXX
+msgid "Newest first (largest ID first)"
+msgstr "最新优先（最大 ID 优先）"
+
+#: wc-better-admin-search.php:XXX
+msgid "Oldest first (smallest ID first)"
+msgstr "最旧优先（最小 ID 优先）"
+
+#: wc-better-admin-search.php:XXX
+msgid "Alphabetical (A-Z)"
+msgstr "字母顺序（A-Z）"
+
+#: wc-better-admin-search.php:XXX
+msgid "Products Page Results Limit"
+msgstr "产品页面结果限制"
+
+#: wc-better-admin-search.php:XXX
+msgid "Maximum number of results to show on the Products page (default: -1 for no limit, uses WordPress default). Set to 0 or -1 for no limit."
+msgstr "产品页面上显示的最大结果数（默认值：-1 表示无限制，使用 WordPress 默认值）。设置为 0 或 -1 表示无限制。"
